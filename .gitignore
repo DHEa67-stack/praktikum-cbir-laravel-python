@@ -1,0 +1,39 @@
+# Environment dan informasi rahasia
+**/.env
+**/.env.*
+!**/.env.example
+
+# Dependensi Laravel dan JavaScript
+**/vendor/
+**/node_modules/
+
+# Virtual environment Python
+**/venv/
+**/.venv/
+
+# Cache dan file sementara Python
+**/__pycache__/
+**/*.py[cod]
+
+# Cache dan file hasil pengujian Laravel
+**/.phpunit.cache/
+**/bootstrap/cache/*.php
+
+# Log
+**/*.log
+
+# File sistem operasi dan editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Database lokal yang tidak perlu dipublikasikan
+**/database/*.sqlite
+**/database/*.sqlite-*
+
+# Gambar hasil upload aplikasi Laravel
+**/storage/app/public/images/
+
+# File sementara Laravel
+**/storage/framework/
+**/storage/logs/
